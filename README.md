@@ -55,7 +55,7 @@ npm test
 ## CI と公開
 
 - **CI**（`.github/workflows/ci.yml`）：PR と `main` への push のたびに、型チェック・テスト・ビルドを実行します。
-- **公開**（`.github/workflows/deploy.yml`）：`main` に push されると、ビルドした `dist/` を GitHub Pages（https://nagata-minoru.github.io/glb/）に公開します。
+- **公開**（`.github/workflows/deploy.yml`）：`main` に push されると、ビルドした `dist/` を [GitHub Pages](https://nagata-minoru.github.io/glb/) に公開します。
 
 ## ファイル構成
 
